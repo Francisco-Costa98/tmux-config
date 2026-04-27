@@ -1,0 +1,5 @@
+# tmux plugin manager downloads
+plugins/
+
+# tmux-resurrect/continuum state files
+resurrect/
